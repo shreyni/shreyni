@@ -14,7 +14,7 @@
 🏢 **Previously** – Deloitte | VOLTELA | TATA Elxsi  
 🔬 **Focus Areas** – Personalization, Messaging Optimization, Contextual Bandits & RL, Learning-to-Rank, Multimodal AI  
 🚀 Passionate about **production ML**, **decisioning systems**, and **MLOps**  
-📬 **Let's connect** → [Email](mailto:ucanfindshreyas18@gmail.com) | [LinkedIn](https://www.linkedin.com/in/shreyni/) | [Portfolio](#)
+📬 **Let's connect** → [LinkedIn](https://www.linkedin.com/in/shreyni/) |
 
 ---
 
