@@ -36,7 +36,7 @@
 ## 💼 Experience Snapshots
 
 ### 🎯 **Senior Data Scientist** – Target *(July 2025 – Present)*
-- 📬 Building ML models for large-scale **consumer messaging & personalization** on the MOE team
+- 📬 Building ML models for large-scale **consumer messaging & personalization** 
 - 📈 Developed a **content lift model** to quantify and optimize digital messaging impact
 - 🗓️ Designing **day-of-week engagement prediction** models and **contextual bandit / RL** proof-of-concepts on push notification send-and-click data
 - 🔬 Exploring **two-tower architectures**, shared embeddings, and learning-to-rank pipelines to enhance personalization scoring
