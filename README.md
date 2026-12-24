@@ -2,7 +2,7 @@
 <h3 align="center">🎯 Sr. Data Scientist @ Target (Personalization & Messaging) | 🎓 MS CS @ Syracuse | 🚀 Building Scalable ML & RL Systems</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F79A00&center=true&vCenter=true&width=650&lines=Personalization+%26+Messaging+ML+at+Scale...;Contextual+Bandits+%7C+RL+%7C+Two-Tower+Models;Lift+Modeling+%7C+Multimodal+AI+%7C+Streaming+Pipelines;Always+Learning+%7C+Open+to+Collab+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F79A00&center=true&vCenter=true&width=650&lines=Personalization+%26+Messaging+ML+at+Scale...;Contextual+Bandits+%7C+RL+%7C+Two-Tower+Models;lift+Modeling+%7C+Multimodal+AI+%7C+Streaming+Pipelines;Always+Learning+%7C+Open+to+Collab+%F0%9F%9A%80" />
 </p>
 
 ---
